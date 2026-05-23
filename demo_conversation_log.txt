@@ -1,0 +1,56 @@
+===== Student Enrollment Agent — 5-Turn Demo =====
+Session thread_id: demo_session
+
+--- Turn 1 ---
+User: Hi, what programs do you offer in computer science?
+Assistant: We offer the following programs in computer science:
+
+1. Artificial Intelligence and Machine Learning
+2. Cybersecurity
+3. Software Engineering
+
+If you need more information about any specific program, feel free to ask!
+
+--- Turn 2 ---
+User: What's the application deadline for that?
+Assistant: Here are the application deadlines for the computer science programs:
+
+1. **Artificial Intelligence and Machine Learning**
+   - Application Deadline: July 15, 2026
+   - Document Deadline: July 25, 2026
+   - Decision Date: August 10, 2026
+
+2. **Cybersecurity**
+   - Application Deadline: August 1, 2026
+   - Document Deadline: August 10, 2026
+   - Decision Date: August 20, 2026
+
+3. **Software Engineering**
+   - Application Deadline: July 30, 2026
+   - Document Deadline: August 5, 2026
+   - Decision Date: August 18, 2026
+
+If you have any more questions or need assistance with the application process, let me know!
+
+--- Turn 3 ---
+User: I already applied. My ID is APP-1042. What's my status?
+Assistant: Your application status for the program in **Artificial Intelligence and Machine Learning** is currently **Documents Pending**. 
+
+Here are the next steps you need to take:
+- **Submit academic transcripts**
+- **Recommendation letter**
+
+Make sure to submit these documents to complete your application. If you have any questions or need further assistance, feel free to ask!
+
+--- Turn 4 ---
+User: Can I get a fee waiver?
+Assistant: I'd recommend speaking with an enrollment counselor for that. Would you like me to connect you?
+
+--- Turn 5 ---
+User: What documents do I still need to submit?
+Assistant: You still need to submit the following documents for your application:
+
+1. **Academic transcripts**
+2. **Recommendation letter**
+
+Make sure to submit these as soon as possible to complete your application. If you have any other questions or need assistance, just let me know!
